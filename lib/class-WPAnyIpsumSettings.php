@@ -360,7 +360,7 @@ if ( ! class_exists( 'WPAnyIpsumSettings' ) ) {
 		public function section_header( $args ) {
 
 			switch ( $args['id'] ) {
-			case 'help';
+			case 'help':
 				include_once 'admin-help.php';
 				break;
 			case 'api':
